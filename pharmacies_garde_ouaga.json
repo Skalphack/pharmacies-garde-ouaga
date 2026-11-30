@@ -40,16 +40,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "Pharmacie Nongui",
-    "adresse": "Ouagadougou, Tampouy",
-    "telephone": "25408488",
-    "lat": 12.3847,
-    "lng": -1.57531,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-nongui-266",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "Pharmacie  Vièl",
     "adresse": "Ouagadougou, Route de Kamboincé, Porte des soeurs après CMA PAUL VI",
     "telephone": "25459825",
@@ -57,6 +47,16 @@
     "lng": -1.5512,
     "statut": "en_garde",
     "fiche_url": "../pharmacie--viel-195",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "Pharmacie Nongui",
+    "adresse": "Ouagadougou, Tampouy",
+    "telephone": "25408488",
+    "lat": 12.3847,
+    "lng": -1.57531,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-nongui-266",
     "date": "2026-11-30"
   },
   {
@@ -110,16 +110,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "pharmacie Adama",
-    "adresse": "Ouagadougou, En face du Marché de Pissy non loin de la Caisse Populaire",
-    "telephone": "62337777",
-    "lat": 12.3357,
-    "lng": -1.56836,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-adama-47",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "pharmacie Espoir",
     "adresse": "Ouagadougou, Larlé face à la Maison des Jeunes",
     "telephone": "25315412",
@@ -127,6 +117,16 @@
     "lng": -1.54574,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-espoir-122",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie Adama",
+    "adresse": "Ouagadougou, En face du Marché de Pissy non loin de la Caisse Populaire",
+    "telephone": "62337777",
+    "lat": 12.3357,
+    "lng": -1.56836,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-adama-47",
     "date": "2026-11-30"
   },
   {
@@ -150,16 +150,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "pharmacie La Croix",
-    "adresse": "Ouagadougou, Gounghin, Près de l'échangeur de l'ouest face au Jardin le Challege",
-    "telephone": "25341264",
-    "lat": 12.3617,
-    "lng": -1.5436,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-la-croix-236",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "pharmacie Les Grâces",
     "adresse": "Ouagadougou, Av. de la Concorde Nationale, secteur 17 Tanghin",
     "telephone": "60808077",
@@ -167,6 +157,16 @@
     "lng": -1.51375,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-graces-136",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie La Croix",
+    "adresse": "Ouagadougou, Gounghin, Près de l'échangeur de l'ouest face au Jardin le Challege",
+    "telephone": "25341264",
+    "lat": 12.3617,
+    "lng": -1.5436,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-la-croix-236",
     "date": "2026-11-30"
   },
   {
@@ -200,16 +200,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "pharmacie Lallé",
-    "adresse": "Ouagadougou, Av Pierre Claver BADEMBIE NIEZIEN, 50m du feu tricolore, Kouritenga",
-    "telephone": "25456725",
-    "lat": 12.3227,
-    "lng": -1.55209,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-lalle-240",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "pharmacie Diawara",
     "adresse": "Ouagadougou, Rue du grand marché - Centre ville coté LONAB",
     "telephone": "25306168",
@@ -217,6 +207,16 @@
     "lng": -1.52409,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-diawara-110",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie Lallé",
+    "adresse": "Ouagadougou, Av Pierre Claver BADEMBIE NIEZIEN, 50m du feu tricolore, Kouritenga",
+    "telephone": "25456725",
+    "lat": 12.3227,
+    "lng": -1.55209,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-lalle-240",
     "date": "2026-11-30"
   },
   {
@@ -230,26 +230,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "Pharmacie Maignon",
-    "adresse": "Ouagadougou, Av. Bassawarga Kamsonghin face au CM de Samandin",
-    "telephone": "78836136",
-    "lat": 12.3503,
-    "lng": -1.52655,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-maignon-255",
-    "date": "2026-11-30"
-  },
-  {
-    "nom": "pharmacie Amitié Miyougou",
-    "adresse": "Ouagadougou, Boulevard de la circulation, sect 25 Cissin à 200m du marché de Paagla yiri",
-    "telephone": "25385236",
-    "lat": 12.3345,
-    "lng": -1.53524,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-amitie-53",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "pharmacie de l'Hôpital",
     "adresse": "Ouagadougou, A coté de l'Hopital Yalgado Ouedraogo",
     "telephone": "25306641",
@@ -260,23 +240,13 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "Pharmacie  Sahel",
-    "adresse": "Ouagadougou, Av. du Président Sangoulé LAMIZANA. Koulaba sur alignement du siège de ORANGE",
-    "telephone": "25318195",
-    "lat": 12.3663,
-    "lng": -1.51487,
+    "nom": "Pharmacie Maignon",
+    "adresse": "Ouagadougou, Av. Bassawarga Kamsonghin face au CM de Samandin",
+    "telephone": "78836136",
+    "lat": 12.3503,
+    "lng": -1.52655,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie--sahel-218",
-    "date": "2026-11-30"
-  },
-  {
-    "nom": "pharmacie du Kadiogo",
-    "adresse": "Ouagadougou, 1207, Avenue Kwamé N'Krumah, immeuble CNSS; Face à Coris Bank siège",
-    "telephone": "25318788",
-    "lat": 12.3603,
-    "lng": -1.51737,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-du-kadiogo-166",
+    "fiche_url": "../pharmacie-maignon-255",
     "date": "2026-11-30"
   },
   {
@@ -290,6 +260,36 @@
     "date": "2026-11-30"
   },
   {
+    "nom": "Pharmacie  Sahel",
+    "adresse": "Ouagadougou, Av. du Président Sangoulé LAMIZANA. Koulaba sur alignement du siège de ORANGE",
+    "telephone": "25318195",
+    "lat": 12.3663,
+    "lng": -1.51487,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie--sahel-218",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie Amitié Miyougou",
+    "adresse": "Ouagadougou, Boulevard de la circulation, sect 25 Cissin à 200m du marché de Paagla yiri",
+    "telephone": "25385236",
+    "lat": 12.3345,
+    "lng": -1.53524,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-amitie-53",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie du Kadiogo",
+    "adresse": "Ouagadougou, 1207, Avenue Kwamé N'Krumah, immeuble CNSS; Face à Coris Bank siège",
+    "telephone": "25318788",
+    "lat": 12.3603,
+    "lng": -1.51737,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-du-kadiogo-166",
+    "date": "2026-11-30"
+  },
+  {
     "nom": "Pharmacie Wayalghin",
     "adresse": "Ouagadougou, En Face du mur du camps CRS, vers ANTBA(en venant de la MACO à gauche après l'ENAREF)",
     "telephone": "25395208",
@@ -297,16 +297,6 @@
     "lng": -1.47869,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-wayalghin-377",
-    "date": "2026-11-30"
-  },
-  {
-    "nom": "pharmacie Kouma",
-    "adresse": "Ouagadougou, Boulevard France-Afrique Ouaga 2000, à 100m de Ouaga FM",
-    "telephone": "25385742",
-    "lat": 12.3131,
-    "lng": -1.52905,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-kouma-233",
     "date": "2026-11-30"
   },
   {
@@ -320,6 +310,16 @@
     "date": "2026-11-30"
   },
   {
+    "nom": "pharmacie Kouma",
+    "adresse": "Ouagadougou, Boulevard France-Afrique Ouaga 2000, à 100m de Ouaga FM",
+    "telephone": "25385742",
+    "lat": 12.3131,
+    "lng": -1.52905,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-kouma-233",
+    "date": "2026-11-30"
+  },
+  {
     "nom": "pharmacie 1200 logements",
     "adresse": "Ouagadougou, Av. Babanguida face à l'Hopital Saint CAMILLE 1200 logements",
     "telephone": "25360252",
@@ -327,6 +327,16 @@
     "lng": -1.49395,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-1200-logements-44",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "Pharmacie El Shaddai",
+    "adresse": "Ouagadougou, Benogo à 100 mètres du Pont Ana na yélé",
+    "telephone": "25410002",
+    "lat": 12.4146,
+    "lng": -1.46316,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-el-shaddai-372",
     "date": "2026-11-30"
   },
   {
@@ -340,13 +350,13 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "Pharmacie El Shaddai",
-    "adresse": "Ouagadougou, Benogo à 100 mètres du Pont Ana na yélé",
-    "telephone": "25410002",
-    "lat": 12.4146,
-    "lng": -1.46316,
+    "nom": "Pharmacie  Sotissé",
+    "adresse": "Ouagadougou, Quartier Wayalguin à coté de la Clinique de l'Est",
+    "telephone": "25364148",
+    "lat": 12.3971,
+    "lng": -1.46852,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-el-shaddai-372",
+    "fiche_url": "../pharmacie--sotisse-211",
     "date": "2026-11-30"
   },
   {
@@ -367,16 +377,6 @@
     "lng": -1.51789,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-rocher-220",
-    "date": "2026-11-30"
-  },
-  {
-    "nom": "Pharmacie  Sotissé",
-    "adresse": "Ouagadougou, Quartier Wayalguin à coté de la Clinique de l'Est",
-    "telephone": "25364148",
-    "lat": 12.3971,
-    "lng": -1.46852,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie--sotisse-211",
     "date": "2026-11-30"
   },
   {
@@ -430,16 +430,6 @@
     "date": "2026-11-30"
   },
   {
-    "nom": "pharmacie Afiya",
-    "adresse": "Ouagadougou, Zone 1 à 300m du lycée Badenya, Face au non loti",
-    "telephone": "25488347",
-    "lat": 12.3555,
-    "lng": -1.4688,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-afiya-50",
-    "date": "2026-11-30"
-  },
-  {
     "nom": "Pharmacie Pierre Tapsoba",
     "adresse": "Ouagadougou, Saaba à 100m de la Station OTAM",
     "telephone": "25508148",
@@ -447,6 +437,16 @@
     "lng": -1.44338,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-pierre-tapsoba-261",
+    "date": "2026-11-30"
+  },
+  {
+    "nom": "pharmacie Afiya",
+    "adresse": "Ouagadougou, Zone 1 à 300m du lycée Badenya, Face au non loti",
+    "telephone": "25488347",
+    "lat": 12.3555,
+    "lng": -1.4688,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-afiya-50",
     "date": "2026-11-30"
   },
   {
