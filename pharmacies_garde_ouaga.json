@@ -140,16 +140,6 @@
     "date": "2026-12-04"
   },
   {
-    "nom": "Pharmacie  Providence",
-    "adresse": "Ouagadougou, Larlé, à 200m de la Gare STAF",
-    "telephone": null,
-    "lat": 12.3734,
-    "lng": -1.53884,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie--providence-224",
-    "date": "2026-12-04"
-  },
-  {
     "nom": "pharmacie Adama",
     "adresse": "Ouagadougou, En face du Marché de Pissy non loin de la Caisse Populaire",
     "telephone": "62337777",
@@ -157,6 +147,16 @@
     "lng": -1.56836,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-adama-47",
+    "date": "2026-12-04"
+  },
+  {
+    "nom": "Pharmacie  Providence",
+    "adresse": "Ouagadougou, Larlé, à 200m de la Gare STAF",
+    "telephone": null,
+    "lat": 12.3734,
+    "lng": -1.53884,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie--providence-224",
     "date": "2026-12-04"
   },
   {
@@ -360,16 +360,6 @@
     "date": "2026-12-04"
   },
   {
-    "nom": "pharmacie Musée",
-    "adresse": "Ouagadougou, Blvd Tansoba côté Est du Mur du Musée National",
-    "telephone": "25366841",
-    "lat": 12.3797,
-    "lng": -1.46923,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-musee-249",
-    "date": "2026-12-04"
-  },
-  {
     "nom": "Pharmacie Le Rocher",
     "adresse": "Ouagadougou, Rue séparant Ouaga 2000 et PAtte d'oie à 1km de la Mosquée KANAZOE",
     "telephone": "25408387",
@@ -377,6 +367,16 @@
     "lng": -1.51789,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-rocher-220",
+    "date": "2026-12-04"
+  },
+  {
+    "nom": "pharmacie Musée",
+    "adresse": "Ouagadougou, Blvd Tansoba côté Est du Mur du Musée National",
+    "telephone": "25366841",
+    "lat": 12.3797,
+    "lng": -1.46923,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-musee-249",
     "date": "2026-12-04"
   },
   {
