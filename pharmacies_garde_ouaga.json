@@ -10,6 +10,16 @@
     "date": "2026-12-14"
   },
   {
+    "nom": "Pharmacie  Rakismanegre",
+    "adresse": "Ouagadougou, Tampouy, Non loin du Chateau d'eau, sur la voie de la nouvelle mairie de l'arrdt 9",
+    "telephone": "25401134",
+    "lat": 12.4184,
+    "lng": -1.56879,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie--rakismanegre-223",
+    "date": "2026-12-14"
+  },
+  {
     "nom": "Pharmacie Sainte Véronique",
     "adresse": "Ouagadougou, Zagtouli , En face du marché de Zagtouli sur la route CIMAT",
     "telephone": "63260404",
@@ -27,16 +37,6 @@
     "lng": -1.5822,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-la-roche-364",
-    "date": "2026-12-14"
-  },
-  {
-    "nom": "Pharmacie  Rakismanegre",
-    "adresse": "Ouagadougou, Tampouy, Non loin du Chateau d'eau, sur la voie de la nouvelle mairie de l'arrdt 9",
-    "telephone": "25401134",
-    "lat": 12.4184,
-    "lng": -1.56879,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie--rakismanegre-223",
     "date": "2026-12-14"
   },
   {
@@ -70,6 +70,16 @@
     "date": "2026-12-14"
   },
   {
+    "nom": "Pharmacie Yohanan",
+    "adresse": "Ouagadougou, Toudoubweogo, dernière les rails à côté de l'église",
+    "telephone": "61836161",
+    "lat": 12.4342,
+    "lng": -1.51139,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-yohanan-387",
+    "date": "2026-12-14"
+  },
+  {
     "nom": "pharmacie Boulmiougou",
     "adresse": "Ouagadougou, Arrdts n°6, Sect 27, 166 rue de Boassa, Pissy à 200m du Complexe Scolaire Sainte-Famille",
     "telephone": "25431268",
@@ -90,16 +100,6 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Progrès",
-    "adresse": "Ouagadougou, Pissy, route de Bobo face à UBIPHARM",
-    "telephone": "25430162",
-    "lat": 12.3435,
-    "lng": -1.56891,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-progres-175",
-    "date": "2026-12-14"
-  },
-  {
     "nom": "Pharmacie Schifeyi",
     "adresse": "Ouagadougou, Non loin du Blvd de la jeunesse vers le foyer des Sapeurs Pompiers du Camp Sangoulé Lamizana",
     "telephone": "25402742",
@@ -110,23 +110,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Yohanan",
-    "adresse": "Ouagadougou, Toudoubweogo, dernière les rails à côté de l'église",
-    "telephone": "61836161",
-    "lat": 12.4342,
-    "lng": -1.51139,
+    "nom": "Pharmacie Progrès",
+    "adresse": "Ouagadougou, Pissy, route de Bobo face à UBIPHARM",
+    "telephone": "25430162",
+    "lat": 12.3435,
+    "lng": -1.56891,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-yohanan-387",
-    "date": "2026-12-14"
-  },
-  {
-    "nom": "Pharmacie Sigri",
-    "adresse": "Ouagadougou, Av. du Conseil de l'Entente Gounghin, non loin de la Station Total et Marina Market",
-    "telephone": "25346422",
-    "lat": 12.3584,
-    "lng": -1.54894,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-sigri-169",
+    "fiche_url": "../pharmacie-progres-175",
     "date": "2026-12-14"
   },
   {
@@ -137,6 +127,16 @@
     "lng": -1.53697,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-cite-an-iii-87",
+    "date": "2026-12-14"
+  },
+  {
+    "nom": "Pharmacie Sigri",
+    "adresse": "Ouagadougou, Av. du Conseil de l'Entente Gounghin, non loin de la Station Total et Marina Market",
+    "telephone": "25346422",
+    "lat": 12.3584,
+    "lng": -1.54894,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-sigri-169",
     "date": "2026-12-14"
   },
   {
@@ -180,13 +180,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie  Martin",
-    "adresse": "Ouagadougou, Av. de la Dignité, non loin de la radio SAVANE FM",
-    "telephone": "25508459",
-    "lat": 12.3282,
-    "lng": -1.55117,
+    "nom": "Pharmacie  Neima",
+    "adresse": "Ouagadougou, Somgandé, Toukin Yaar",
+    "telephone": "25655682",
+    "lat": 12.412,
+    "lng": -1.49599,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie--martin-181",
+    "fiche_url": "../pharmacie--neima-177",
     "date": "2026-12-14"
   },
   {
@@ -197,16 +197,6 @@
     "lng": -1.53412,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-heera-150",
-    "date": "2026-12-14"
-  },
-  {
-    "nom": "Pharmacie Wati",
-    "adresse": "Ouagadougou, Cissin à 200m de l'Ecole de Santé St Edvige",
-    "telephone": "25385292",
-    "lat": 12.3445,
-    "lng": -1.54035,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-wati-139",
     "date": "2026-12-14"
   },
   {
@@ -230,13 +220,23 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie  Neima",
-    "adresse": "Ouagadougou, Somgandé, Toukin Yaar",
-    "telephone": "25655682",
-    "lat": 12.412,
-    "lng": -1.49599,
+    "nom": "Pharmacie Wati",
+    "adresse": "Ouagadougou, Cissin à 200m de l'Ecole de Santé St Edvige",
+    "telephone": "25385292",
+    "lat": 12.3445,
+    "lng": -1.54035,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie--neima-177",
+    "fiche_url": "../pharmacie-wati-139",
+    "date": "2026-12-14"
+  },
+  {
+    "nom": "Pharmacie  Martin",
+    "adresse": "Ouagadougou, Av. de la Dignité, non loin de la radio SAVANE FM",
+    "telephone": "25508459",
+    "lat": 12.3282,
+    "lng": -1.55117,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie--martin-181",
     "date": "2026-12-14"
   },
   {
@@ -260,13 +260,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Danouma",
-    "adresse": "Ouagadougou, Bonheur Ville à 300mètres du rond-point de la transition",
-    "telephone": "25395554",
-    "lat": 12.2892,
-    "lng": -1.56353,
+    "nom": "Pharmacie Koulouba",
+    "adresse": "Ouagadougou, Koulouba à 200m côté Ouest du marché de Boins-Yaaré",
+    "telephone": "25311918",
+    "lat": 12.3668,
+    "lng": -1.50964,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-danouma-361",
+    "fiche_url": "../pharmacie-koulouba-184",
     "date": "2026-12-14"
   },
   {
@@ -280,23 +280,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Koulouba",
-    "adresse": "Ouagadougou, Koulouba à 200m côté Ouest du marché de Boins-Yaaré",
-    "telephone": "25311918",
-    "lat": 12.3668,
-    "lng": -1.50964,
+    "nom": "Pharmacie Danouma",
+    "adresse": "Ouagadougou, Bonheur Ville à 300mètres du rond-point de la transition",
+    "telephone": "25395554",
+    "lat": 12.2892,
+    "lng": -1.56353,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-koulouba-184",
-    "date": "2026-12-14"
-  },
-  {
-    "nom": "pharmacie du Faso",
-    "adresse": "Ouagadougou, Patte-d'oie, Blvd France - Afrique à 300m de l'agence BOA à france-Afrique",
-    "telephone": "25381929",
-    "lat": 12.3219,
-    "lng": -1.52803,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-du-faso-126",
+    "fiche_url": "../pharmacie-danouma-361",
     "date": "2026-12-14"
   },
   {
@@ -330,13 +320,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Sud",
-    "adresse": "Ouagadougou, Centre Commerciale Ouaga 2000 à coté de l'Hôtel Libya",
-    "telephone": "25376860",
-    "lat": 12.307,
-    "lng": -1.52677,
+    "nom": "pharmacie du Faso",
+    "adresse": "Ouagadougou, Patte-d'oie, Blvd France - Afrique à 300m de l'agence BOA à france-Afrique",
+    "telephone": "25381929",
+    "lat": 12.3219,
+    "lng": -1.52803,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-sud-168",
+    "fiche_url": "../pharmacie-du-faso-126",
     "date": "2026-12-14"
   },
   {
@@ -350,13 +340,13 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Viim",
-    "adresse": "Ouagadougou, Nagrin, 100 mètres du Centre Médical",
-    "telephone": null,
-    "lat": 12.2852,
-    "lng": -1.53389,
+    "nom": "Pharmacie Sud",
+    "adresse": "Ouagadougou, Centre Commerciale Ouaga 2000 à coté de l'Hôtel Libya",
+    "telephone": "25376860",
+    "lat": 12.307,
+    "lng": -1.52677,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-viim-362",
+    "fiche_url": "../pharmacie-sud-168",
     "date": "2026-12-14"
   },
   {
@@ -370,16 +360,6 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "pharmacie Augustine",
-    "adresse": "Ouagadougou, Ouaga 200 à environ 300m de l'échangeur en partance vers le monument des martyres",
-    "telephone": "25376100",
-    "lat": 12.3255,
-    "lng": -1.50294,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-augustine-61",
-    "date": "2026-12-14"
-  },
-  {
     "nom": "Pharmacie Jourdain",
     "adresse": "Ouagadougou, Blvd Tansoba, 100m de l'hôpital Pédiatrique",
     "telephone": "25360686",
@@ -387,6 +367,16 @@
     "lng": -1.4742,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-jourdain-164",
+    "date": "2026-12-14"
+  },
+  {
+    "nom": "Pharmacie Viim",
+    "adresse": "Ouagadougou, Nagrin, 100 mètres du Centre Médical",
+    "telephone": null,
+    "lat": 12.2852,
+    "lng": -1.53389,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-viim-362",
     "date": "2026-12-14"
   },
   {
@@ -400,6 +390,16 @@
     "date": "2026-12-14"
   },
   {
+    "nom": "pharmacie Augustine",
+    "adresse": "Ouagadougou, Ouaga 200 à environ 300m de l'échangeur en partance vers le monument des martyres",
+    "telephone": "25376100",
+    "lat": 12.3255,
+    "lng": -1.50294,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-augustine-61",
+    "date": "2026-12-14"
+  },
+  {
     "nom": "pharmacie Karpala",
     "adresse": "Ouagadougou, Route CFAO-KARPALA(Hopital ex-Sect 30)",
     "telephone": "25371414",
@@ -407,16 +407,6 @@
     "lng": -1.49036,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-karpala-227",
-    "date": "2026-12-14"
-  },
-  {
-    "nom": "pharmacie Denisa",
-    "adresse": "Ouagadougou, Secteur 14 Komsilga non loin du CHU de Tengandogo",
-    "telephone": "71827660",
-    "lat": 12.2538,
-    "lng": -1.52927,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-denisa-98",
     "date": "2026-12-14"
   },
   {
@@ -430,6 +420,16 @@
     "date": "2026-12-14"
   },
   {
+    "nom": "pharmacie Denisa",
+    "adresse": "Ouagadougou, Secteur 14 Komsilga non loin du CHU de Tengandogo",
+    "telephone": "71827660",
+    "lat": 12.2538,
+    "lng": -1.52927,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-denisa-98",
+    "date": "2026-12-14"
+  },
+  {
     "nom": "Pharmacie  Lauriers / Les Lorriers",
     "adresse": "Ouagadougou, Karpala sur la voie des Pylônes non loin de la Cave Simporé",
     "telephone": "25483755",
@@ -440,16 +440,6 @@
     "date": "2026-12-14"
   },
   {
-    "nom": "Pharmacie Zidou",
-    "adresse": "Ouagadougou, Balkuy, en face de l'immeuble Yelhi",
-    "telephone": "61078860",
-    "lat": 12.3038,
-    "lng": -1.47645,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-137",
-    "date": "2026-12-14"
-  },
-  {
     "nom": "Pharmacie Univers",
     "adresse": "Ouagadougou, Saaba, sur la voie principale, à 500m de la prefecture de Saaba",
     "telephone": "25419965",
@@ -457,6 +447,16 @@
     "lng": -1.42603,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-univers-140",
+    "date": "2026-12-14"
+  },
+  {
+    "nom": "Pharmacie Zidou",
+    "adresse": "Ouagadougou, Balkuy, en face de l'immeuble Yelhi",
+    "telephone": "61078860",
+    "lat": 12.3038,
+    "lng": -1.47645,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-137",
     "date": "2026-12-14"
   },
   {
