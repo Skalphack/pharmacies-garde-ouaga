@@ -120,16 +120,6 @@
     "date": "2026-12-23"
   },
   {
-    "nom": "pharmacie Baraka",
-    "adresse": "Ouagadougou, Côté Est de la Cours du Ouidi Naaba",
-    "telephone": null,
-    "lat": 12.3787,
-    "lng": -1.5398,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-baraka-66",
-    "date": "2026-12-23"
-  },
-  {
     "nom": "pharmacie la Famille",
     "adresse": "Ouagadougou, Quartier Pissy, Sect. 12 Arrdt 3, à 500m de Chic Hotel",
     "telephone": "25430685",
@@ -137,6 +127,16 @@
     "lng": -1.58294,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-la-famille-124",
+    "date": "2026-12-23"
+  },
+  {
+    "nom": "pharmacie Baraka",
+    "adresse": "Ouagadougou, Côté Est de la Cours du Ouidi Naaba",
+    "telephone": null,
+    "lat": 12.3787,
+    "lng": -1.5398,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-baraka-66",
     "date": "2026-12-23"
   },
   {
@@ -240,6 +240,16 @@
     "date": "2026-12-23"
   },
   {
+    "nom": "pharmacie Naab-Raga",
+    "adresse": "Ouagadougou, Samandin, Avenue Oumarou KANAZOE à 100m du marché de Naab Raage",
+    "telephone": "70143977",
+    "lat": 12.3525,
+    "lng": -1.53168,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-naab-raga-250",
+    "date": "2026-12-23"
+  },
+  {
     "nom": "Pharmacie Téranga",
     "adresse": "Ouagadougou, Zogona, 13 avenue Babanguida",
     "telephone": "25360970",
@@ -257,16 +267,6 @@
     "lng": -1.48162,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-la-fraternite-129",
-    "date": "2026-12-23"
-  },
-  {
-    "nom": "pharmacie Naab-Raga",
-    "adresse": "Ouagadougou, Samandin, Avenue Oumarou KANAZOE à 100m du marché de Naab Raage",
-    "telephone": "70143977",
-    "lat": 12.3525,
-    "lng": -1.53168,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-naab-raga-250",
     "date": "2026-12-23"
   },
   {
@@ -320,16 +320,6 @@
     "date": "2026-12-23"
   },
   {
-    "nom": "pharmacie Hosanna",
-    "adresse": "Ouagadougou, Route de Fada en face du lycée Naba Yemdé",
-    "telephone": "25412648",
-    "lat": 12.4028,
-    "lng": -1.438,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-hosanna-156",
-    "date": "2026-12-23"
-  },
-  {
     "nom": "pharmacie Dunia",
     "adresse": "Ouagadougou, 1200 Logements, Avenue des Arts/ Face au rond-point des Artiste ex sect. 14",
     "telephone": "25362051",
@@ -347,6 +337,16 @@
     "lng": -1.52616,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-st-julien-207",
+    "date": "2026-12-23"
+  },
+  {
+    "nom": "pharmacie Hosanna",
+    "adresse": "Ouagadougou, Route de Fada en face du lycée Naba Yemdé",
+    "telephone": "25412648",
+    "lat": 12.4028,
+    "lng": -1.438,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-hosanna-156",
     "date": "2026-12-23"
   },
   {
@@ -370,16 +370,6 @@
     "date": "2026-12-23"
   },
   {
-    "nom": "Pharmacie Nazani",
-    "adresse": "Ouagadougou, Dassasgo",
-    "telephone": "25366510",
-    "lat": 12.3777,
-    "lng": -1.46235,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-nazani-369",
-    "date": "2026-12-23"
-  },
-  {
     "nom": "Pharmacie Noom-Wendé",
     "adresse": "Ouagadougou, Rue Liwaga, après le lycée UNIVERSALIS en allant à Pissy",
     "telephone": "25503117",
@@ -390,6 +380,16 @@
     "date": "2026-12-23"
   },
   {
+    "nom": "Pharmacie Nazani",
+    "adresse": "Ouagadougou, Dassasgo",
+    "telephone": "25366510",
+    "lat": 12.3777,
+    "lng": -1.46235,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-nazani-369",
+    "date": "2026-12-23"
+  },
+  {
     "nom": "Pharmacie  Zone I",
     "adresse": "Ouagadougou, A 200m du marché de la Zone 1",
     "telephone": "25481513",
@@ -397,6 +397,16 @@
     "lng": -1.4703,
     "statut": "en_garde",
     "fiche_url": "../pharmacie--zone-i-186",
+    "date": "2026-12-23"
+  },
+  {
+    "nom": "pharmacie Coura",
+    "adresse": "Ouagadougou, 200m Côté oueste du rond-point des Droits Humains",
+    "telephone": "25388390",
+    "lat": 12.3273,
+    "lng": -1.51927,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-coura-93",
     "date": "2026-12-23"
   },
   {
@@ -417,16 +427,6 @@
     "lng": -1.46015,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-tiyele-200",
-    "date": "2026-12-23"
-  },
-  {
-    "nom": "pharmacie Coura",
-    "adresse": "Ouagadougou, 200m Côté oueste du rond-point des Droits Humains",
-    "telephone": "25388390",
-    "lat": 12.3273,
-    "lng": -1.51927,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-coura-93",
     "date": "2026-12-23"
   },
   {
