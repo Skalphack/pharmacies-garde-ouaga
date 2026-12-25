@@ -10,16 +10,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "PHARMACIE BABA",
-    "adresse": "Ouagadougou, Kamboinsin Silmiyiri à côté du marché de Silmiyiri non loin des cimetières de kamboinsin au bord du gourdron",
-    "telephone": "25351000",
-    "lat": 12.4418,
-    "lng": -1.55213,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-baba-386",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "Pharmacie St Michel",
     "adresse": "Ouagadougou, Rimkièta non loin de la pharmacie Barkwendé",
     "telephone": "25454808",
@@ -30,13 +20,13 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "Pharmacie Kamboinsin",
-    "adresse": "Ouagadougou, Face du Centre Emetteur de KAMBOINSIN",
-    "telephone": "62574949",
-    "lat": 12.4345,
-    "lng": -1.54942,
+    "nom": "PHARMACIE BABA",
+    "adresse": "Ouagadougou, Kamboinsin Silmiyiri à côté du marché de Silmiyiri non loin des cimetières de kamboinsin au bord du gourdron",
+    "telephone": "25351000",
+    "lat": 12.4418,
+    "lng": -1.55213,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-kamboinsin-366",
+    "fiche_url": "../pharmacie-baba-386",
     "date": "2026-12-25"
   },
   {
@@ -50,16 +40,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie Galiam",
-    "adresse": "Ouagadougou, Tampouy, route de la mairie de Sig-Nonghin, non loin du rond-point de la cité AZIMO",
-    "telephone": null,
-    "lat": 12.3997,
-    "lng": -1.56614,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-galiam-132",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "pharmacie Charis",
     "adresse": "Ouagadougou, Cite relai de Agtouli, route de bobo après le complexe scolaire Saint Justin",
     "telephone": "25479878",
@@ -67,6 +47,26 @@
     "lng": -1.61516,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-charis-83",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "Pharmacie Kamboinsin",
+    "adresse": "Ouagadougou, Face du Centre Emetteur de KAMBOINSIN",
+    "telephone": "62574949",
+    "lat": 12.4345,
+    "lng": -1.54942,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-kamboinsin-366",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie Galiam",
+    "adresse": "Ouagadougou, Tampouy, route de la mairie de Sig-Nonghin, non loin du rond-point de la cité AZIMO",
+    "telephone": null,
+    "lat": 12.3997,
+    "lng": -1.56614,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-galiam-132",
     "date": "2026-12-25"
   },
   {
@@ -90,13 +90,13 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "Pharmacie Zoungrana",
-    "adresse": "Ouagadougou, Sect. 17 Tanghin rue 23/125 à coté de la boulangerie Wend Konta",
-    "telephone": "25409875",
-    "lat": 12.3979,
-    "lng": -1.5295,
+    "nom": "pharmacie Arzouma",
+    "adresse": "Ouagadougou, Pissy, à 100m de la clinique du Plateau, non loin de la salle de ciné de Pissy",
+    "telephone": "25480153",
+    "lat": 12.3319,
+    "lng": -1.57458,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-zoungrana-185",
+    "fiche_url": "../pharmacie-arzouma-59",
     "date": "2026-12-25"
   },
   {
@@ -110,13 +110,13 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie Arzouma",
-    "adresse": "Ouagadougou, Pissy, à 100m de la clinique du Plateau, non loin de la salle de ciné de Pissy",
-    "telephone": "25480153",
-    "lat": 12.3319,
-    "lng": -1.57458,
+    "nom": "Pharmacie Zoungrana",
+    "adresse": "Ouagadougou, Sect. 17 Tanghin rue 23/125 à coté de la boulangerie Wend Konta",
+    "telephone": "25409875",
+    "lat": 12.3979,
+    "lng": -1.5295,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-arzouma-59",
+    "fiche_url": "../pharmacie-zoungrana-185",
     "date": "2026-12-25"
   },
   {
@@ -140,26 +140,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie Hamamickely",
-    "adresse": "Ouagadougou, Somgandé à 300m du CSPS du Sect. 19 ex sect 25, Arrdt 4",
-    "telephone": "73783299",
-    "lat": 12.418,
-    "lng": -1.50429,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-hamamickely-146",
-    "date": "2026-12-25"
-  },
-  {
-    "nom": "pharmacie Djimbia",
-    "adresse": "Ouagadougou, Tanghin, 400m après le drond-point du Rotary",
-    "telephone": "25357765",
-    "lat": 12.4014,
-    "lng": -1.51434,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-djimbia-113",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "pharmacie Kamin",
     "adresse": "Ouagadougou, Sect. 06 Gounghin, côté Est du marché de Goughin",
     "telephone": "25343028",
@@ -177,6 +157,26 @@
     "lng": -1.54624,
     "statut": "en_garde",
     "fiche_url": "../pharmacie--sacre-coeur-219",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie Djimbia",
+    "adresse": "Ouagadougou, Tanghin, 400m après le drond-point du Rotary",
+    "telephone": "25357765",
+    "lat": 12.4014,
+    "lng": -1.51434,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-djimbia-113",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie Hamamickely",
+    "adresse": "Ouagadougou, Somgandé à 300m du CSPS du Sect. 19 ex sect 25, Arrdt 4",
+    "telephone": "73783299",
+    "lat": 12.418,
+    "lng": -1.50429,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-hamamickely-146",
     "date": "2026-12-25"
   },
   {
@@ -200,16 +200,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie Naaba Koom",
-    "adresse": "Ouagadougou, 200m de la Clinique Note-Dame-de-la-Paix",
-    "telephone": "25483334",
-    "lat": 12.3992,
-    "lng": -1.50343,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-naaba-koom-251",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "Pharmacie de la Poste",
     "adresse": "Ouagadougou, Koulouba",
     "telephone": "25318424",
@@ -227,6 +217,26 @@
     "lng": -1.53168,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-naab-raga-250",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie Naaba Koom",
+    "adresse": "Ouagadougou, 200m de la Clinique Note-Dame-de-la-Paix",
+    "telephone": "25483334",
+    "lat": 12.3992,
+    "lng": -1.50343,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-naaba-koom-251",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie Belle Ville à Ouaga",
+    "adresse": "Ouagadougou, Route de Komsilga/ BRAFASO/ 75e Anniversaire AD",
+    "telephone": "25408414",
+    "lat": 12.3075,
+    "lng": -1.55768,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-belle-ville-a-ouaga-70",
     "date": "2026-12-25"
   },
   {
@@ -260,16 +270,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie Belle Ville à Ouaga",
-    "adresse": "Ouagadougou, Route de Komsilga/ BRAFASO/ 75e Anniversaire AD",
-    "telephone": "25408414",
-    "lat": 12.3075,
-    "lng": -1.55768,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-belle-ville-a-ouaga-70",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "Pharmacie  Santé-vitalité",
     "adresse": "Ouagadougou, Rue WARABA, 500m après la cité de l'ASECNA en quittant le boulevard France-Afrique",
     "telephone": "25409413",
@@ -277,16 +277,6 @@
     "lng": -1.53627,
     "statut": "en_garde",
     "fiche_url": "../pharmacie--sante-vitalite-217",
-    "date": "2026-12-25"
-  },
-  {
-    "nom": "Pharmacie Téranga",
-    "adresse": "Ouagadougou, Zogona, 13 avenue Babanguida",
-    "telephone": "25360970",
-    "lat": 12.3818,
-    "lng": -1.49342,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-teranga-201",
     "date": "2026-12-25"
   },
   {
@@ -310,6 +300,16 @@
     "date": "2026-12-25"
   },
   {
+    "nom": "Pharmacie Téranga",
+    "adresse": "Ouagadougou, Zogona, 13 avenue Babanguida",
+    "telephone": "25360970",
+    "lat": 12.3818,
+    "lng": -1.49342,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-teranga-201",
+    "date": "2026-12-25"
+  },
+  {
     "nom": "Pharmacie  St Lazare",
     "adresse": "Ouagadougou, 1200 Logements, rue 14.54",
     "telephone": "25368648",
@@ -320,16 +320,6 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "pharmacie la Fraternité",
-    "adresse": "Ouagadougou, 100m de ENAREF, Coté ECOBANK",
-    "telephone": null,
-    "lat": 12.3901,
-    "lng": -1.48162,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-la-fraternite-129",
-    "date": "2026-12-25"
-  },
-  {
     "nom": "pharmacie Coura",
     "adresse": "Ouagadougou, 200m Côté oueste du rond-point des Droits Humains",
     "telephone": "25388390",
@@ -337,6 +327,16 @@
     "lng": -1.51927,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-coura-93",
+    "date": "2026-12-25"
+  },
+  {
+    "nom": "pharmacie la Fraternité",
+    "adresse": "Ouagadougou, 100m de ENAREF, Coté ECOBANK",
+    "telephone": null,
+    "lat": 12.3901,
+    "lng": -1.48162,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-la-fraternite-129",
     "date": "2026-12-25"
   },
   {
@@ -360,13 +360,13 @@
     "date": "2026-12-25"
   },
   {
-    "nom": "Pharmacie Ninrwa",
-    "adresse": "Ouagadougou, Toute Benogo - Kossodo( Av Colonel A. Michel OUEDRAOGO) Bogodogo à 400m du marché",
-    "telephone": "25418038",
-    "lat": 12.4052,
-    "lng": -1.45669,
+    "nom": "pharmacie Nagrin",
+    "adresse": "Ouagadougou, Route de Saponé avant l'hôpital Balise Compaoré",
+    "telephone": "25469048",
+    "lat": 12.2898,
+    "lng": -1.52982,
     "statut": "en_garde",
-    "fiche_url": "../pharmacie-ninrwa-267",
+    "fiche_url": "../pharmacie-nagrin-252",
     "date": "2026-12-25"
   },
   {
@@ -380,6 +380,16 @@
     "date": "2026-12-25"
   },
   {
+    "nom": "Pharmacie Ninrwa",
+    "adresse": "Ouagadougou, Toute Benogo - Kossodo( Av Colonel A. Michel OUEDRAOGO) Bogodogo à 400m du marché",
+    "telephone": "25418038",
+    "lat": 12.4052,
+    "lng": -1.45669,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-ninrwa-267",
+    "date": "2026-12-25"
+  },
+  {
     "nom": "Pharmacie  Yennenga",
     "adresse": "Ouagadougou, Blvd Tansoba face à la mairie de BOGODOGO",
     "telephone": "25370337",
@@ -387,16 +397,6 @@
     "lng": -1.48818,
     "statut": "en_garde",
     "fiche_url": "../pharmacie--yennenga-188",
-    "date": "2026-12-25"
-  },
-  {
-    "nom": "pharmacie Nagrin",
-    "adresse": "Ouagadougou, Route de Saponé avant l'hôpital Balise Compaoré",
-    "telephone": "25469048",
-    "lat": 12.2898,
-    "lng": -1.52982,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-nagrin-252",
     "date": "2026-12-25"
   },
   {
@@ -420,6 +420,16 @@
     "date": "2026-12-25"
   },
   {
+    "nom": "Pharmacie Aïmèvo",
+    "adresse": "Ouagadougou, En Face de la Mairie de Karpala(Arrdt. 11) env. 20m après le Chateau de l'ONEA",
+    "telephone": "25393699",
+    "lat": 12.3394,
+    "lng": -1.4795,
+    "statut": "en_garde",
+    "fiche_url": "../pharmacie-aimevo-370",
+    "date": "2026-12-25"
+  },
+  {
     "nom": "Pharmacie Tiyele / Ti-yéélé",
     "adresse": "Ouagadougou, Rue 28.284, secteur 43 non loin du lycée Ste Collette",
     "telephone": "64364636",
@@ -437,16 +447,6 @@
     "lng": -1.438,
     "statut": "en_garde",
     "fiche_url": "../pharmacie-hosanna-156",
-    "date": "2026-12-25"
-  },
-  {
-    "nom": "Pharmacie Aïmèvo",
-    "adresse": "Ouagadougou, En Face de la Mairie de Karpala(Arrdt. 11) env. 20m après le Chateau de l'ONEA",
-    "telephone": "25393699",
-    "lat": 12.3394,
-    "lng": -1.4795,
-    "statut": "en_garde",
-    "fiche_url": "../pharmacie-aimevo-370",
     "date": "2026-12-25"
   },
   {
