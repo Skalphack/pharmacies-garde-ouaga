@@ -1,18 +1,22 @@
 name: Grattoir Pharmacies de Garde Ouaga
 on:
   schedule:
-    - cron: '5 0 * * *'   # 00h05 UTC — 1ère tentative
-    - cron: '0 2 * * *'   # 02h00 UTC — 2ème tentative
-    - cron: '0 4 * * *'   # 04h00 UTC — 3ème tentative
-    - cron: '0 6 * * *'   # 06h00 UTC — 4ème tentative (filet de sécurité)
+    # GitHub peut lancer ces tâches avec plusieurs heures de retard :
+    # on multiplie les passages et on évite les heures pleines.
+    - cron: '7,27,47 0-5 * * *'   # trois essais par heure, de 00h à 06h UTC
+    - cron: '17 */3 * * *'        # puis toutes les 3 heures
   workflow_dispatch:
+concurrency:
+  group: scrape-garde
+permissions:
+  contents: write
 jobs:
   scrape:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
-      - name: Installateur Python
+      - name: Installer Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -22,10 +26,6 @@ jobs:
         run: python scraper.py
       - name: Vérifier le fichier généré
         run: |
-          echo "=== Contenu de pharmacies_garde_ouaga.json ==="
-          cat pharmacies_garde_ouaga.json
-          echo ""
-          echo "=== Nombre de pharmacies ==="
           python3 -c "import json; data=json.load(open('pharmacies_garde_ouaga.json')); print(f'{len(data)} pharmacie(s) trouvée(s)')"
       - name: Sauvegarder sur GitHub
         run: |
@@ -37,5 +37,4 @@ jobs:
           else
             git commit -m "🏥 Garde du $(date +'%Y-%m-%d') mise à jour"
             git push
-            echo "✅ Fichier poussé sur GitHub avec succès"
           fi
